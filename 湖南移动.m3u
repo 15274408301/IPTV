@@ -124,7 +124,7 @@ http://192.168.50.1:1991/rtp/239.1.0.86:1025
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/新疆卫视.png" group-title="卫视频道",新疆卫视
 http://192.168.50.1:1991/rtp/239.1.0.87:1025
 
-# === 本地频道 ===
+# === 湖南频道 ===
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南经视.png" group-title="本地频道",湖南经视
 http://192.168.50.1:1991/rtp/239.1.0.181:1025
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南爱晚.png" group-title="本地频道",湖南爱晚
