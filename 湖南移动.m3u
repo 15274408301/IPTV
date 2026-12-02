@@ -125,23 +125,23 @@ http://192.168.50.1:1991/rtp/239.1.0.86:1025
 http://192.168.50.1:1991/rtp/239.1.0.87:1025
 
 # === 湖南频道 ===
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南经视.png" group-title="本地频道",湖南经视
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南经视.png" group-title="湖南频道",湖南经视
 http://192.168.50.1:1991/rtp/239.1.0.181:1025
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南爱晚.png" group-title="本地频道",湖南爱晚
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南爱晚.png" group-title="湖南频道",湖南爱晚
 http://192.168.50.1:1991/rtp/239.1.0.113:1025
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南都市.png" group-title="本地频道",湖南都市
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南都市.png" group-title="湖南频道",湖南都市
 http://192.168.50.1:1991/rtp/239.1.0.110:1025
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南电影.png" group-title="本地频道",湖南电影
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南电影.png" group-title="湖南频道",湖南电影
 http://192.168.50.1:1991/rtp/239.1.0.107:1025
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南电视剧.png" group-title="本地频道",湖南电视剧
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南电视剧.png" group-title="湖南频道",湖南电视剧
 http://192.168.50.1:1991/rtp/239.1.0.106:1025
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南娱乐.png" group-title="本地频道",湖南娱乐
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南娱乐.png" group-title="湖南频道",湖南娱乐
 http://192.168.50.1:1991/rtp/239.1.0.236:1025
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南国际.png" group-title="本地频道",湖南国际
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南国际.png" group-title="湖南频道",湖南国际
 http://192.168.50.1:1991/rtp/239.1.0.114:1025
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/金鹰卡通.png" group-title="本地频道",金鹰卡通
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/金鹰卡通.png" group-title="湖南频道",金鹰卡通
 http://192.168.50.1:1991/rtp/239.1.0.108:1025
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/金鹰纪实.png" group-title="本地频道",金鹰纪实
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/金鹰纪实.png" group-title="湖南频道",金鹰纪实
 http://192.168.50.1:1991/rtp/239.1.0.190:1025
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南教育.png" group-title="本地频道",湖南教育
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南教育.png" group-title="湖南频道",湖南教育
 http://192.168.50.1:1991/rtp/239.1.0.201:1025
